@@ -922,5 +922,17 @@
     "kind": "algorithm",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-11-29",
+    "slug": "maze-28x9-43m",
+    "title": "28×9 미로 — 만들고, 푼다",
+    "pitch": "Seeded maze generation (randomized DFS) with a BFS shortest-path solve, in ASCII. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/maze-28x9-43m",
+    "lang": "javascript",
+    "combo": "물리 시뮬레이션|benchmark|외부 의존성 0개",
+    "kind": "benchmark",
+    "source": "fallback",
+    "verified": true
   }
 ]
