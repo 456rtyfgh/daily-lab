@@ -934,5 +934,17 @@
     "kind": "benchmark",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-11-30",
+    "slug": "rule-149-echo",
+    "title": "Rule 149 — 1차원 세포 자동자",
+    "pitch": "Elementary cellular automaton rule 149, rendered as an ASCII strip. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/rule-149-echo",
+    "lang": "javascript",
+    "combo": "확률과 무작위|algorithm|테스트가 구현보다 길어야 함",
+    "kind": "algorithm",
+    "source": "fallback",
+    "verified": true
   }
 ]
