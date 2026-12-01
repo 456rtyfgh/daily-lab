@@ -958,5 +958,17 @@
     "kind": "data-art",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-02",
+    "slug": "maze-28x12-6p6",
+    "title": "28×12 미로 — 만들고, 푼다",
+    "pitch": "Seeded maze generation (randomized DFS) with a BFS shortest-path solve, in ASCII. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/maze-28x12-6p6",
+    "lang": "html",
+    "combo": "기억과 학습|game|모든 값이 정수",
+    "kind": "game",
+    "source": "fallback",
+    "verified": true
   }
 ]
