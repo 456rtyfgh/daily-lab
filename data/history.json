@@ -946,5 +946,17 @@
     "kind": "algorithm",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-01",
+    "slug": "ulam-spiral-301-4cx",
+    "title": "울람 나선 301×301 — 소수는 흩어지지 않는다",
+    "pitch": "Interactive Ulam spiral: integers in a square spiral, primes marked. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/ulam-spiral-301-4cx",
+    "lang": "html",
+    "combo": "금융과 단위 환산|data-art|출력이 전부 ASCII 아트",
+    "kind": "data-art",
+    "source": "fallback",
+    "verified": true
   }
 ]
