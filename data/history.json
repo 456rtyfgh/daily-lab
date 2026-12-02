@@ -970,5 +970,17 @@
     "kind": "game",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-03",
+    "slug": "ant-lrrrrrllr-5e",
+    "title": "개미 규칙 LRRRRRLLR — 튜밋 격자",
+    "pitch": "Generalized Langton's ant (turmite) rule LRRRRRLLR, drawn as ASCII. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/ant-lrrrrrllr-5e",
+    "lang": "python",
+    "combo": "그래프와 네트워크|algorithm|테스트가 구현보다 길어야 함",
+    "kind": "algorithm",
+    "source": "fallback",
+    "verified": true
   }
 ]
