@@ -994,5 +994,17 @@
     "kind": "game",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-05",
+    "slug": "ulam-spiral-251-2oy",
+    "title": "울람 나선 251×251 — 소수는 흩어지지 않는다",
+    "pitch": "Interactive Ulam spiral: integers in a square spiral, primes marked. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/ulam-spiral-251-2oy",
+    "lang": "javascript",
+    "combo": "이미지 픽셀|library|설정 가능한 시드 하나로 전체 결과가 결정됨",
+    "kind": "library",
+    "source": "fallback",
+    "verified": true
   }
 ]
