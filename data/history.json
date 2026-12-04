@@ -982,5 +982,17 @@
     "kind": "algorithm",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-04",
+    "slug": "rule-193-rule",
+    "title": "Rule 193 — 1차원 세포 자동자",
+    "pitch": "Elementary cellular automaton rule 193, rendered as an ASCII strip. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/rule-193-rule",
+    "lang": "html",
+    "combo": "터미널과 셸|game|메모리 O(1)",
+    "kind": "game",
+    "source": "fallback",
+    "verified": true
   }
 ]
