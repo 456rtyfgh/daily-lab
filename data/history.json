@@ -1006,5 +1006,17 @@
     "kind": "library",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-06",
+    "slug": "maze-20x12-517",
+    "title": "20×12 미로 — 만들고, 푼다",
+    "pitch": "Seeded maze generation (randomized DFS) with a BFS shortest-path solve, in ASCII. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/maze-20x12-517",
+    "lang": "html",
+    "combo": "생물과 성장 패턴|data-art|모든 값이 정수",
+    "kind": "data-art",
+    "source": "fallback",
+    "verified": true
   }
 ]
