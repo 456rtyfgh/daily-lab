@@ -1018,5 +1018,17 @@
     "kind": "data-art",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-07",
+    "slug": "ant-rl-ln",
+    "title": "개미 규칙 RL — 튜밋 격자",
+    "pitch": "Generalized Langton's ant (turmite) rule RL, drawn as ASCII. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/ant-rl-ln",
+    "lang": "html",
+    "combo": "천문과 우주|web-toy|되돌리기(undo) 지원",
+    "kind": "web-toy",
+    "source": "fallback",
+    "verified": true
   }
 ]
