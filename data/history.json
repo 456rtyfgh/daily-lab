@@ -1030,5 +1030,17 @@
     "kind": "web-toy",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-08",
+    "slug": "rule-60-echo",
+    "title": "Rule 60 — 1차원 세포 자동자",
+    "pitch": "Elementary cellular automaton rule 60, rendered as an ASCII strip. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/rule-60-echo",
+    "lang": "html",
+    "combo": "파일과 포맷|data-art|재귀 없이 구현",
+    "kind": "data-art",
+    "source": "fallback",
+    "verified": true
   }
 ]
