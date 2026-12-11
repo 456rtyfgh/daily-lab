@@ -1066,5 +1066,17 @@
     "kind": "generator",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-11",
+    "slug": "maze-36x18-43g",
+    "title": "36×18 미로 — 만들고, 푼다",
+    "pitch": "Seeded maze generation (randomized DFS) with a BFS shortest-path solve, in ASCII. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/maze-36x18-43g",
+    "lang": "html",
+    "combo": "파일과 포맷|data-art|입력 없이 결정론적으로 동작",
+    "kind": "data-art",
+    "source": "fallback",
+    "verified": true
   }
 ]
