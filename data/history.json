@@ -1078,5 +1078,17 @@
     "kind": "data-art",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-12",
+    "slug": "ulam-spiral-151-1r7",
+    "title": "울람 나선 151×151 — 소수는 흩어지지 않는다",
+    "pitch": "Interactive Ulam spiral: integers in a square spiral, primes marked. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/ulam-spiral-151-1r7",
+    "lang": "html",
+    "combo": "천문과 우주|visualizer|재귀 없이 구현",
+    "kind": "visualizer",
+    "source": "fallback",
+    "verified": true
   }
 ]
