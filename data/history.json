@@ -1114,5 +1114,17 @@
     "kind": "visualizer",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "maze-28x18-2fh",
+    "title": "28×18 미로 — 만들고, 푼다",
+    "pitch": "Seeded maze generation (randomized DFS) with a BFS shortest-path solve, in ASCII. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/maze-28x18-2fh",
+    "lang": "javascript",
+    "combo": "색과 빛|cli|핵심 로직 100줄 이하",
+    "kind": "cli",
+    "source": "fallback",
+    "verified": true
   }
 ]
