@@ -1138,5 +1138,17 @@
     "kind": "generator",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "rule-89-rule",
+    "title": "Rule 89 — 1차원 세포 자동자",
+    "pitch": "Elementary cellular automaton rule 89, rendered as an ASCII strip. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/rule-89-rule",
+    "lang": "javascript",
+    "combo": "금융과 단위 환산|benchmark|핵심 로직 100줄 이하",
+    "kind": "benchmark",
+    "source": "fallback",
+    "verified": true
   }
 ]
