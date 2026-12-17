@@ -1150,5 +1150,17 @@
     "kind": "benchmark",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "ant-lrrrrrllr-o2",
+    "title": "개미 규칙 LRRRRRLLR — 튜밋 격자",
+    "pitch": "Generalized Langton's ant (turmite) rule LRRRRRLLR, drawn as ASCII. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/ant-lrrrrrllr-o2",
+    "lang": "html",
+    "combo": "지도와 좌표|data-art|이모지 없이 흑백만",
+    "kind": "data-art",
+    "source": "fallback",
+    "verified": true
   }
 ]
