@@ -1174,5 +1174,17 @@
     "kind": "puzzle-solver",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-20",
+    "slug": "maze-28x9-6da",
+    "title": "28×9 미로 — 만들고, 푼다",
+    "pitch": "Seeded maze generation (randomized DFS) with a BFS shortest-path solve, in ASCII. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/maze-28x9-6da",
+    "lang": "javascript",
+    "combo": "시간과 달력|simulation|설정 가능한 시드 하나로 전체 결과가 결정됨",
+    "kind": "simulation",
+    "source": "fallback",
+    "verified": true
   }
 ]
