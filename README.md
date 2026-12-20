@@ -7,14 +7,15 @@ Claude 가 그 조합에 맞는 프로젝트를 설계·구현하면,
 문법 검사와 실제 실행을 통과한 것만 새 repo 로 올라간다.
 
 ```
-99개 · 2026-09-14 ~ 2026-12-20
-`cli` 11 · `simulation` 10 · `benchmark` 10 · `data-art` 10 · `web-toy` 10 · `visualizer` 9 · `generator` 8 · `puzzle-solver` 8 · `library` 7 · `game` 6 · `algorithm` 5 · `parser` 5
+100개 · 2026-09-14 ~ 2026-12-21
+`cli` 11 · `simulation` 10 · `benchmark` 10 · `data-art` 10 · `web-toy` 10 · `visualizer` 9 · `library` 8 · `generator` 8 · `puzzle-solver` 8 · `game` 6 · `algorithm` 5 · `parser` 5
 ```
 
 ## 기록
 
 | 날짜 | 프로젝트 | 형태 | 언어 |
 |---|---|---|---|
+| 2026-12-21 | [개미 규칙 RL — 튜밋 격자](https://github.com/456rtyfgh/ant-rl-fg) | `library` | javascript |
 | 2026-12-20 | [28×9 미로 — 만들고, 푼다](https://github.com/456rtyfgh/maze-28x9-6da) | `simulation` | javascript |
 | 2026-12-19 | [28×15 미로 — 만들고, 푼다](https://github.com/456rtyfgh/maze-28x15-7fe) | `puzzle-solver` | javascript |
 | 2026-12-18 | [개미 규칙 LRRRRRLLR — 튜밋 격자](https://github.com/456rtyfgh/ant-lrrrrrllr-o2) | `data-art` | html |
@@ -74,7 +75,6 @@ Claude 가 그 조합에 맞는 프로젝트를 설계·구현하면,
 | 2026-10-25 | [울람 나선 101×101 — 소수는 흩어지지 않는다](https://github.com/456rtyfgh/ulam-spiral-101-73o) | `parser` | javascript |
 | 2026-10-24 | [Rule 167 — 1차원 세포 자동자](https://github.com/456rtyfgh/rule-167-echo) | `game` | html |
 | 2026-10-23 | [개미 규칙 RL — 튜밋 격자](https://github.com/456rtyfgh/ant-rl-2h) | `puzzle-solver` | javascript |
-| 2026-10-22 | [20×21 미로 — 만들고, 푼다](https://github.com/456rtyfgh/maze-20x21-2x) | `data-art` | html |
 
 > 전체 기록은 [`data/history.json`](data/history.json)에 있다.
 

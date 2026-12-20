@@ -1186,5 +1186,17 @@
     "kind": "simulation",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "ant-rl-fg",
+    "title": "개미 규칙 RL — 튜밋 격자",
+    "pitch": "Generalized Langton's ant (turmite) rule RL, drawn as ASCII. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/ant-rl-fg",
+    "lang": "javascript",
+    "combo": "색과 빛|library|단일 파일",
+    "kind": "library",
+    "source": "fallback",
+    "verified": true
   }
 ]
