@@ -1198,5 +1198,17 @@
     "kind": "library",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "rule-137-rule",
+    "title": "Rule 137 — 1차원 세포 자동자",
+    "pitch": "Elementary cellular automaton rule 137, rendered as an ASCII strip. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/rule-137-rule",
+    "lang": "python",
+    "combo": "물리 시뮬레이션|cli|이모지 없이 흑백만",
+    "kind": "cli",
+    "source": "fallback",
+    "verified": true
   }
 ]
