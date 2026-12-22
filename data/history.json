@@ -1210,5 +1210,17 @@
     "kind": "cli",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "ulam-spiral-101-411",
+    "title": "울람 나선 101×101 — 소수는 흩어지지 않는다",
+    "pitch": "Interactive Ulam spiral: integers in a square spiral, primes marked. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/ulam-spiral-101-411",
+    "lang": "python",
+    "combo": "소리와 리듬|parser|외부 의존성 0개",
+    "kind": "parser",
+    "source": "fallback",
+    "verified": true
   }
 ]
