@@ -1222,5 +1222,17 @@
     "kind": "parser",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-24",
+    "slug": "maze-36x9-c8",
+    "title": "36×9 미로 — 만들고, 푼다",
+    "pitch": "Seeded maze generation (randomized DFS) with a BFS shortest-path solve, in ASCII. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/maze-36x9-c8",
+    "lang": "html",
+    "combo": "텍스트와 언어|data-art|테스트가 구현보다 길어야 함",
+    "kind": "data-art",
+    "source": "fallback",
+    "verified": true
   }
 ]
