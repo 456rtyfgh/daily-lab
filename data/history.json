@@ -1234,5 +1234,17 @@
     "kind": "data-art",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "ant-lrrrrrllr-qw",
+    "title": "개미 규칙 LRRRRRLLR — 튜밋 격자",
+    "pitch": "Generalized Langton's ant (turmite) rule LRRRRRLLR, drawn as ASCII. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/ant-lrrrrrllr-qw",
+    "lang": "html",
+    "combo": "기억과 학습|web-toy|외부 의존성 0개",
+    "kind": "web-toy",
+    "source": "fallback",
+    "verified": true
   }
 ]
