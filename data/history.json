@@ -1246,5 +1246,17 @@
     "kind": "web-toy",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "rule-101-echo",
+    "title": "Rule 101 — 1차원 세포 자동자",
+    "pitch": "Elementary cellular automaton rule 101, rendered as an ASCII strip. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/rule-101-echo",
+    "lang": "python",
+    "combo": "물리 시뮬레이션|simulation|단일 파일",
+    "kind": "simulation",
+    "source": "fallback",
+    "verified": true
   }
 ]
