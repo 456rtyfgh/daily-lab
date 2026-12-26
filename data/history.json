@@ -1258,5 +1258,17 @@
     "kind": "simulation",
     "source": "fallback",
     "verified": true
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "ulam-spiral-151-5p0",
+    "title": "울람 나선 151×151 — 소수는 흩어지지 않는다",
+    "pitch": "Interactive Ulam spiral: integers in a square spiral, primes marked. Zero dependencies.",
+    "url": "https://github.com/456rtyfgh/ulam-spiral-151-5p0",
+    "lang": "html",
+    "combo": "금융과 단위 환산|data-art|설정 가능한 시드 하나로 전체 결과가 결정됨",
+    "kind": "data-art",
+    "source": "fallback",
+    "verified": true
   }
 ]
